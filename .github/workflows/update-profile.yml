@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
 jobs:
   readme:
     runs-on: ubuntu-latest
@@ -30,7 +34,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md stats.json assets/banner-dark.svg assets/banner-light.svg
-          git diff --cached --quiet || git commit -m "chore: refresh profile README" && git push
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: refresh profile README"
+          git pull --rebase
+          git push
 
   snake:
     runs-on: ubuntu-latest
