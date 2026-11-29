@@ -37,7 +37,7 @@
 <div align="center">
 
 <!--START_SECTION:numbers-->
-**11.2k** GitHub followers · **213** public repos · **3.7k** stars · **30.2k** forks across personal + @TrainWithShubham org
+**11.2k** GitHub followers · **214** public repos · **3.7k** stars · **30.2k** forks across personal + @TrainWithShubham org
 <!--END_SECTION:numbers-->
 
 </div>
@@ -61,7 +61,7 @@
 | [**two-tier-flask-app**](https://github.com/LondheShubham153/two-tier-flask-app) | Flask + MySQL two-tier app with Docker setup | 248 | 3.5k |
 | [**Wanderlust-Mega-Project**](https://github.com/LondheShubham153/Wanderlust-Mega-Project) | End-to-end three-tier MERN deployment on an EKS cluster | 196 | 2.4k |
 | [**agentic-ai-for-devops**](https://github.com/TrainWithShubham/agentic-ai-for-devops) | Agentic AI for DevOps with local LLMs (Ollama), Kubernetes and Temporal | 51 | 191 |
-| [**AI-BankApp-DevOps**](https://github.com/TrainWithShubham/AI-BankApp-DevOps) | AI-powered Spring Boot banking app with CI/CD, Kubernetes, Helm, Terraform, monitoring and GitOps | 44 | 358 |
+| [**AI-BankApp-DevOps**](https://github.com/TrainWithShubham/AI-BankApp-DevOps) | AI-powered Spring Boot banking app with CI/CD, Kubernetes, Helm, Terraform, monitoring and GitOps | 44 | 359 |
 <!--END_SECTION:projects-->
 
 <sub>Stars and forks refresh automatically every day.</sub>
