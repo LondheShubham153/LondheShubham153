@@ -60,7 +60,7 @@
 | [**django-notes-app**](https://github.com/LondheShubham153/django-notes-app) | React + Django notes app for the TWS community to containerise and deploy | 274 | 6.4k |
 | [**two-tier-flask-app**](https://github.com/LondheShubham153/two-tier-flask-app) | Flask + MySQL two-tier app with Docker setup | 248 | 3.5k |
 | [**Wanderlust-Mega-Project**](https://github.com/LondheShubham153/Wanderlust-Mega-Project) | End-to-end three-tier MERN deployment on an EKS cluster | 196 | 2.4k |
-| [**agentic-ai-for-devops**](https://github.com/TrainWithShubham/agentic-ai-for-devops) | Agentic AI for DevOps with local LLMs (Ollama), Kubernetes and Temporal | 51 | 192 |
+| [**agentic-ai-for-devops**](https://github.com/TrainWithShubham/agentic-ai-for-devops) | Agentic AI for DevOps with local LLMs (Ollama), Kubernetes and Temporal | 52 | 192 |
 | [**AI-BankApp-DevOps**](https://github.com/TrainWithShubham/AI-BankApp-DevOps) | AI-powered Spring Boot banking app with CI/CD, Kubernetes, Helm, Terraform, monitoring and GitOps | 44 | 359 |
 <!--END_SECTION:projects-->
 
