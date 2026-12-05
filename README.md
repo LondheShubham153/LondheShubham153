@@ -37,7 +37,7 @@
 <div align="center">
 
 <!--START_SECTION:numbers-->
-**11.2k** GitHub followers · **214** public repos · **3.7k** stars · **30.3k** forks across personal + @TrainWithShubham org
+**11.2k** GitHub followers · **216** public repos · **3.7k** stars · **30.3k** forks across personal + @TrainWithShubham org
 <!--END_SECTION:numbers-->
 
 </div>
