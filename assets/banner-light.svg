@@ -31,7 +31,7 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <text class="tag" x="250" y="168" style="animation:cycle 12s infinite;animation-delay:6s">DevOps · Cloud · Platform Engineering · AI</text>
 <text class="tag" x="250" y="168" style="animation:cycle 12s infinite;animation-delay:9s">Teaching DevOps live, in Hindi &amp; English</text>
 <g style="animation:rise .8s 0.4s backwards"><rect x="250" y="205" width="160" height="58" rx="14" fill="#7a4fc41a" stroke="#7a4fc4aa"/>
-<text x="330" y="233" text-anchor="middle" class="num">201K+</text><text x="330" y="252" text-anchor="middle" class="lab">YouTube</text></g>
+<text x="330" y="233" text-anchor="middle" class="num">202K+</text><text x="330" y="252" text-anchor="middle" class="lab">YouTube</text></g>
 <g style="animation:rise .8s 0.52s backwards"><rect x="425" y="205" width="160" height="58" rx="14" fill="#7a4fc41a" stroke="#7a4fc4aa"/>
 <text x="505" y="233" text-anchor="middle" class="num">350K</text><text x="505" y="252" text-anchor="middle" class="lab">Community</text></g>
 <g style="animation:rise .8s 0.64s backwards"><rect x="600" y="205" width="160" height="58" rx="14" fill="#7a4fc41a" stroke="#7a4fc4aa"/>

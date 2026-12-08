@@ -2,12 +2,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" alt="Shubham Londhe: Senior Developer Advocate at Temporal, Founder and Educator at TrainWithShubham. 201K+ YouTube subscribers, 350K community, 15K+ learners taught live, 2,500+ placed as DevOps engineers.">
+    <img src="assets/banner-dark.svg" alt="Shubham Londhe: Senior Developer Advocate at Temporal, Founder and Educator at TrainWithShubham. 202K+ YouTube subscribers, 350K community, 15K+ learners taught live, 2,500+ placed as DevOps engineers.">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://www.youtube.com/@TrainWithShubham?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-201K%2B%20subscribers-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="201K+ YouTube subscribers"></a>
+  <a href="https://www.youtube.com/@TrainWithShubham?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-202K%2B%20subscribers-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="202K+ YouTube subscribers"></a>
   <a href="https://www.linkedin.com/in/shubhamlondhe1996/"><img src="https://img.shields.io/badge/LinkedIn-shubhamlondhe1996-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/trainwithshubham__/"><img src="https://img.shields.io/badge/Instagram-trainwithshubham__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://github.com/LondheShubham153"><img src="https://img.shields.io/github/followers/LondheShubham153?style=for-the-badge&logo=github&color=7A4FC4" alt="GitHub followers"></a>
@@ -27,7 +27,7 @@
 
 <table align="center">
   <tr>
-    <td align="center"><h2>201K+</h2>YouTube<br>subscribers</td>
+    <td align="center"><h2>202K+</h2>YouTube<br>subscribers</td>
     <td align="center"><h2>350K</h2>community<br>across platforms</td>
     <td align="center"><h2>15K+</h2>engineers<br>taught live</td>
     <td align="center"><h2>2,500+</h2>learners placed as<br>DevOps engineers</td>
@@ -59,7 +59,7 @@
 | [**node-todo-cicd**](https://github.com/LondheShubham153/node-todo-cicd) | Node.js todo app for building CI/CD pipeline projects | 283 | 6.2k |
 | [**django-notes-app**](https://github.com/LondheShubham153/django-notes-app) | React + Django notes app for the TWS community to containerise and deploy | 274 | 6.4k |
 | [**two-tier-flask-app**](https://github.com/LondheShubham153/two-tier-flask-app) | Flask + MySQL two-tier app with Docker setup | 248 | 3.5k |
-| [**Wanderlust-Mega-Project**](https://github.com/LondheShubham153/Wanderlust-Mega-Project) | End-to-end three-tier MERN deployment on an EKS cluster | 196 | 2.4k |
+| [**Wanderlust-Mega-Project**](https://github.com/LondheShubham153/Wanderlust-Mega-Project) | End-to-end three-tier MERN deployment on an EKS cluster | 197 | 2.4k |
 | [**agentic-ai-for-devops**](https://github.com/TrainWithShubham/agentic-ai-for-devops) | Agentic AI for DevOps with local LLMs (Ollama), Kubernetes and Temporal | 53 | 192 |
 | [**AI-BankApp-DevOps**](https://github.com/TrainWithShubham/AI-BankApp-DevOps) | AI-powered Spring Boot banking app with CI/CD, Kubernetes, Helm, Terraform, monitoring and GitOps | 44 | 360 |
 <!--END_SECTION:projects-->
