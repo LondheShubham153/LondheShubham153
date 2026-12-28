@@ -56,7 +56,7 @@
 | --- | --- | ---: | ---: |
 | [**90DaysOfDevOps**](https://github.com/TrainWithShubham/90DaysOfDevOps) | Structured 90-day DevOps challenge: daily tasks, real practice, job-ready skills | 1.5k | 8.8k |
 | [**kubestarter**](https://github.com/LondheShubham153/kubestarter) | Kubernetes in One Shot: 12-hour tutorial companion, architecture guides, interview questions | 1k | 4.9k |
-| [**node-todo-cicd**](https://github.com/LondheShubham153/node-todo-cicd) | Node.js todo app for building CI/CD pipeline projects | 283 | 6.2k |
+| [**node-todo-cicd**](https://github.com/LondheShubham153/node-todo-cicd) | Node.js todo app for building CI/CD pipeline projects | 284 | 6.2k |
 | [**django-notes-app**](https://github.com/LondheShubham153/django-notes-app) | React + Django notes app for the TWS community to containerise and deploy | 276 | 6.5k |
 | [**two-tier-flask-app**](https://github.com/LondheShubham153/two-tier-flask-app) | Flask + MySQL two-tier app with Docker setup | 247 | 3.5k |
 | [**Wanderlust-Mega-Project**](https://github.com/LondheShubham153/Wanderlust-Mega-Project) | End-to-end three-tier MERN deployment on an EKS cluster | 198 | 2.4k |
